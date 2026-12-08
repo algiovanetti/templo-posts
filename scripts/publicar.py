@@ -4,6 +4,7 @@ import os, sys, json, time, datetime, urllib.request, urllib.parse, pathlib
 
 API = "https://graph.instagram.com/v23.0"
 TOKEN = os.environ["IG_TOKEN"]
+TIPO = os.environ.get("TIPO") or "feed"
 REPO = os.environ["GITHUB_REPOSITORY"]
 BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 RAW = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
@@ -38,6 +39,8 @@ def main():
     pasta = pathlib.Path("fila") / hoje
     if not pasta.is_dir():
         print(f"Nada agendado para {hoje}."); return
+    if TIPO == "story":
+        return publicar_stories(pasta)
     if (pasta / "publicado.json").exists():
         print("Já publicado."); return
     slides = sorted(pasta.glob("slide-*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
@@ -57,6 +60,22 @@ def main():
     pub = call("POST", f"{uid}/media_publish", creation_id=c)
     (pasta / "publicado.json").write_text(json.dumps({"media_id": pub["id"], "em": datetime.datetime.utcnow().isoformat()+"Z"}))
     print("Publicado:", pub["id"])
+
+def publicar_stories(pasta):
+    marca = pasta / "stories-publicados.json"
+    if marca.exists():
+        print("Stories já publicados."); return
+    stories = sorted(pasta.glob("story-*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
+    if not stories:
+        print("Nenhum story para hoje."); return
+    uid = call("GET", "me", fields="user_id")["user_id"]
+    ids = []
+    for s in stories:
+        c = call("POST", f"{uid}/media", image_url=f"{RAW}/{s.as_posix()}", media_type="STORIES")["id"]
+        wait_ready(c)
+        ids.append(call("POST", f"{uid}/media_publish", creation_id=c)["id"])
+    marca.write_text(json.dumps({"media_ids": ids, "em": datetime.datetime.utcnow().isoformat()+"Z"}))
+    print("Stories publicados:", ids)
 
 if __name__ == "__main__":
     main()

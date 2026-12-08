@@ -1,12 +1,17 @@
 name: Publicar post do dia
 on:
   schedule:
-    - cron: "0 15 * * *"   # 12h em Brasília (UTC-3)
+    - cron: "0 15 * * *"   # feed, 12h em Brasília (UTC-3)
+    - cron: "0 22 * * *"   # stories, 19h em Brasília
   workflow_dispatch:
     inputs:
       data:
         description: "Data a publicar (AAAA-MM-DD), vazio = hoje, ou teste para só conferir o token"
         required: false
+      tipo:
+        description: "feed ou story"
+        required: false
+        default: "feed"
 permissions:
   contents: write
 jobs:
@@ -20,6 +25,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           DATA: ${{ inputs.data }}
+          TIPO: ${{ github.event.schedule == '0 22 * * *' && 'story' || inputs.tipo || 'feed' }}
         run: python scripts/publicar.py
       - name: Registrar publicação
         run: |
