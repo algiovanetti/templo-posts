@@ -31,6 +31,9 @@ def wait_ready(cid):
     sys.exit(f"Container {cid} não ficou pronto")
 
 def main():
+    if os.environ.get("DATA") == "teste":
+        me = call("GET", "me", fields="user_id,username")
+        print("Token OK. Conta:", me.get("username")); return
     hoje = os.environ.get("DATA") or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date().isoformat()
     pasta = pathlib.Path("fila") / hoje
     if not pasta.is_dir():

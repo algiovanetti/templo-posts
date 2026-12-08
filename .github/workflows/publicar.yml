@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       data:
-        description: "Data a publicar (AAAA-MM-DD). Vazio = hoje"
+        description: "Data a publicar (AAAA-MM-DD), vazio = hoje, ou teste para só conferir o token"
         required: false
 permissions:
   contents: write
