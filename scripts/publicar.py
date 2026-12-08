@@ -1,0 +1,59 @@
+"""Publica no Instagram o carrossel agendado para hoje (fila/AAAA-MM-DD/).
+Roda no GitHub Actions. Requer o secret IG_TOKEN e o repositório público."""
+import os, sys, json, time, datetime, urllib.request, urllib.parse, pathlib
+
+API = "https://graph.instagram.com/v23.0"
+TOKEN = os.environ["IG_TOKEN"]
+REPO = os.environ["GITHUB_REPOSITORY"]
+BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
+RAW = f"https://raw.githubusercontent.com/{REPO}/{BRANCH}"
+
+def call(method, path, **params):
+    params["access_token"] = TOKEN
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Erro da API em {path}: {e.read().decode()}")
+
+def wait_ready(cid):
+    for _ in range(30):
+        st = call("GET", cid, fields="status_code").get("status_code")
+        if st == "FINISHED": return
+        if st == "ERROR": sys.exit(f"Container {cid} com erro")
+        time.sleep(5)
+    sys.exit(f"Container {cid} não ficou pronto")
+
+def main():
+    hoje = os.environ.get("DATA") or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).date().isoformat()
+    pasta = pathlib.Path("fila") / hoje
+    if not pasta.is_dir():
+        print(f"Nada agendado para {hoje}."); return
+    if (pasta / "publicado.json").exists():
+        print("Já publicado."); return
+    slides = sorted(pasta.glob("slide-*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
+    legenda = (pasta / "legenda.txt").read_text(encoding="utf-8").strip()
+    me = call("GET", "me", fields="user_id,username")
+    uid = me["user_id"]
+    print("Conta:", me.get("username"))
+    if len(slides) == 1:
+        c = call("POST", f"{uid}/media", image_url=f"{RAW}/{slides[0].as_posix()}", caption=legenda)["id"]
+    else:
+        filhos = []
+        for s in slides[:10]:
+            cid = call("POST", f"{uid}/media", image_url=f"{RAW}/{s.as_posix()}", is_carousel_item="true")["id"]
+            wait_ready(cid); filhos.append(cid)
+        c = call("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda)["id"]
+    wait_ready(c)
+    pub = call("POST", f"{uid}/media_publish", creation_id=c)
+    (pasta / "publicado.json").write_text(json.dumps({"media_id": pub["id"], "em": datetime.datetime.utcnow().isoformat()+"Z"}))
+    print("Publicado:", pub["id"])
+
+if __name__ == "__main__":
+    main()
