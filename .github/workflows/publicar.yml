@@ -3,11 +3,13 @@ on:
   schedule:
     # O GitHub atrasa ou pula execuções agendadas; várias tentativas por dia.
     # O script não publica duas vezes (marca publicado.json na pasta do dia).
-    - cron: "7 15 * * *"   # feed, ~12h em Brasília (UTC-3)
-    - cron: "37 15 * * *"  # feed, nova tentativa
-    - cron: "7 16 * * *"   # feed, nova tentativa
-    - cron: "7 22 * * *"   # stories, ~19h em Brasília
-    - cron: "37 22 * * *"  # stories, nova tentativa
+    - cron: "7 14 * * *"   # feed: o GitHub costuma atrasar ~1h, então começa às 11h07 de Brasília
+    - cron: "37 14 * * *"  # feed, nova tentativa
+    - cron: "7 15 * * *"   # feed, nova tentativa
+    - cron: "7 16 * * *"   # feed, última tentativa
+    - cron: "7 21 * * *"   # stories: começa às 18h07 de Brasília
+    - cron: "37 21 * * *"  # stories, nova tentativa
+    - cron: "37 22 * * *"  # stories, última tentativa
   workflow_dispatch:
     inputs:
       data:
@@ -31,7 +33,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           DATA: ${{ inputs.data }}
-          TIPO: ${{ contains(github.event.schedule, ' 22 ') && 'story' || inputs.tipo || 'feed' }}
+          TIPO: ${{ (contains(github.event.schedule, ' 21 ') || contains(github.event.schedule, ' 22 ')) && 'story' || inputs.tipo || 'feed' }}
         run: python scripts/publicar.py
       - name: Registrar publicação
         run: |
