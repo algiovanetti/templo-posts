@@ -43,6 +43,8 @@ def main():
         return publicar_stories(pasta)
     if (pasta / "publicado.json").exists():
         print("Já publicado."); return
+    if (pasta / "reel.mp4").exists():
+        return publicar_reel(pasta)
     slides = sorted(pasta.glob("slide-*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
     legenda = (pasta / "legenda.txt").read_text(encoding="utf-8").strip()
     me = call("GET", "me", fields="user_id,username")
@@ -60,6 +62,26 @@ def main():
     pub = call("POST", f"{uid}/media_publish", creation_id=c)
     (pasta / "publicado.json").write_text(json.dumps({"media_id": pub["id"], "em": datetime.datetime.utcnow().isoformat()+"Z"}))
     print("Publicado:", pub["id"])
+
+def wait_ready_video(cid):
+    for _ in range(60):
+        st = call("GET", cid, fields="status_code,status").get("status_code")
+        if st == "FINISHED": return
+        if st == "ERROR": sys.exit(f"Reel {cid} com erro: {call('GET', cid, fields='status')}")
+        time.sleep(10)
+    sys.exit(f"Reel {cid} não ficou pronto")
+
+def publicar_reel(pasta):
+    legenda = (pasta / "legenda.txt").read_text(encoding="utf-8").strip()
+    uid = call("GET", "me", fields="user_id")["user_id"]
+    params = dict(media_type="REELS", video_url=f"{RAW}/{(pasta / 'reel.mp4').as_posix()}", caption=legenda, share_to_feed="true")
+    if (pasta / "capa.jpg").exists():
+        params["cover_url"] = f"{RAW}/{(pasta / 'capa.jpg').as_posix()}"
+    c = call("POST", f"{uid}/media", **params)["id"]
+    wait_ready_video(c)
+    pub = call("POST", f"{uid}/media_publish", creation_id=c)
+    (pasta / "publicado.json").write_text(json.dumps({"media_id": pub["id"], "tipo": "reel", "em": datetime.datetime.utcnow().isoformat()+"Z"}))
+    print("Reel publicado:", pub["id"])
 
 def publicar_stories(pasta):
     marca = pasta / "stories-publicados.json"

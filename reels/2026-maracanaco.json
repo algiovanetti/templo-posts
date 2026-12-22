@@ -1,0 +1,14 @@
+{
+ "id": "maracanaco",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {"tela": "16 DE JULHO\nDE 1950", "fala": "Dezesseis de julho de mil novecentos e cinquenta."},
+  {"tela": "O BRASIL SÓ\nPRECISAVA\nEMPATAR", "fala": "Quase duzentas mil pessoas no Maracanã. O Brasil precisava só de um empate para ser campeão do mundo pela primeira vez."},
+  {"tela": "FRIAÇA\n1 x 0", "fala": "No começo do segundo tempo, Friaça abre o placar. O estádio explode."},
+  {"tela": "SCHIAFFINO\n1 x 1", "fala": "Mas o Uruguai não se entrega. Schiaffino empata."},
+  {"tela": "GHIGGIA\n1 x 2", "fala": "Faltando onze minutos, Ghiggia avança pela direita e chuta. Gol do Uruguai."},
+  {"tela": "O SILÊNCIO", "fala": "O maior estádio do mundo ficou em silêncio."},
+  {"tela": "MARACANAÇO", "fala": "Até hoje, esse jogo é lembrado como o Maracanaço."},
+  {"tela": "QUEM DA SUA\nFAMÍLIA AINDA\nFALA DESSE\nJOGO?", "fala": "E na sua família, quem ainda fala desse jogo? Conta aqui nos comentários."}
+ ]
+}
