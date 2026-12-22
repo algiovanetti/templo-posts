@@ -22,7 +22,7 @@ jobs:
           mkdir -p previa
           for r in reels/*.json; do
             n=$(basename "$r" .json)
-            if [ ! -f "previa/$n.mp4" ] || [ "$r" -nt "previa/$n.mp4" ] && git diff --name-only HEAD~1 HEAD | grep -q "$r\|scripts/reel.py"; then
+            if [ ! -f "previa/$n.mp4" ]; then
               python scripts/reel.py "$r" "previa/$n.mp4"
             fi
           done
