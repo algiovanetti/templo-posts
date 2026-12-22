@@ -1,7 +1,7 @@
 name: Gerar Reel
 on:
   push:
-    paths: ["reels/*.json", "scripts/reel.py"]
+    paths: ["reels/*.json", "scripts/reel.py", ".github/workflows/gerar-reel.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,6 +26,9 @@ jobs:
               python scripts/reel.py "$r" "previa/$n.mp4"
             fi
           done
+      - name: Testar link de vídeo no jsDelivr
+        run: |
+          curl -sI "https://cdn.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${GITHUB_SHA}/fila/2026-12-09/slide-1.jpg" | grep -iE "^HTTP|content-type" || true
       - name: Salvar
         run: |
           git config user.name "templo-bot"
