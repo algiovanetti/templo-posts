@@ -87,14 +87,18 @@ def publicar_stories(pasta):
     marca = pasta / "stories-publicados.json"
     if marca.exists():
         print("Stories já publicados."); return
-    stories = sorted(pasta.glob("story-*.jpg"), key=lambda p: int(p.stem.split("-")[1]))
+    stories = sorted(list(pasta.glob("story-*.jpg")) + list(pasta.glob("story-*.mp4")), key=lambda p: int(p.stem.split("-")[1]))
     if not stories:
         print("Nenhum story para hoje."); return
     uid = call("GET", "me", fields="user_id")["user_id"]
     ids = []
     for s in stories:
-        c = call("POST", f"{uid}/media", image_url=f"{RAW}/{s.as_posix()}", media_type="STORIES")["id"]
-        wait_ready(c)
+        if s.suffix == ".mp4":
+            c = call("POST", f"{uid}/media", video_url=f"{RAW}/{s.as_posix()}", media_type="STORIES")["id"]
+            wait_ready_video(c)
+        else:
+            c = call("POST", f"{uid}/media", image_url=f"{RAW}/{s.as_posix()}", media_type="STORIES")["id"]
+            wait_ready(c)
         ids.append(call("POST", f"{uid}/media_publish", creation_id=c)["id"])
     marca.write_text(json.dumps({"media_ids": ids, "em": datetime.datetime.utcnow().isoformat()+"Z"}))
     print("Stories publicados:", ids)
