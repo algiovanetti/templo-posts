@@ -1,12 +1,12 @@
 {
- "coletado_em": "2026-12-22T13:27:51.419421Z",
+ "coletado_em": "2026-12-22T14:59:33.471260Z",
  "perfil": {
   "user_id": "17841473580934243",
   "username": "templodasmemorias",
   "account_type": "MEDIA_CREATOR",
   "followers_count": 1977,
   "follows_count": 16,
-  "media_count": 62,
+  "media_count": 63,
   "id": "34958998380410601"
  },
  "conta_diaria": {
@@ -125,7 +125,7 @@
        "end_time": "2026-12-21T08:00:00+0000"
       },
       {
-       "value": 3,
+       "value": 5,
        "end_time": "2026-12-22T08:00:00+0000"
       }
      ],
@@ -284,7 +284,7 @@
      "title": "Views",
      "description": "The number of times your content was played or displayed. Content includes reels, posts, stories.",
      "total_value": {
-      "value": 437
+      "value": 439
      },
      "id": "17841473580934243/insights/views/day"
     }
@@ -744,6 +744,25 @@
  },
  "midias": [
   {
+   "id": "18124254542070755",
+   "caption": "Os dois maiores camisas 9 que o Brasil viu depois de Pelé? 🤔⚽\n\nRomário: herói do tetra e melhor do mundo em 1994.\nRonald",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-22T14:52:27+0000",
+   "like_count": 0,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhQT5Q3EUmA/",
+   "insights": {
+    "reach": 0,
+    "views": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  {
    "id": "17930702292200585",
    "caption": "Expulso na semifinal, titular na final, campeão do mundo. 🏆\n\nNa Copa de 1962, sem Pelé, Garrincha carregou o Brasil até ",
    "media_type": "CAROUSEL_ALBUM",
@@ -811,7 +830,7 @@
    "permalink": "https://www.instagram.com/p/DhGAIgnkf2z/",
    "insights": {
     "reach": 6,
-    "views": 14,
+    "views": 16,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
@@ -1006,7 +1025,9 @@
     "shares": 9,
     "total_interactions": 175,
     "likes": 157,
-    "comments": 2
+    "comments": 2,
+    "ig_reels_avg_watch_time": 25202,
+    "ig_reels_video_view_total_time": 40172392
    }
   },
   {
@@ -1025,7 +1046,9 @@
     "shares": 7,
     "total_interactions": 177,
     "likes": 154,
-    "comments": 2
+    "comments": 2,
+    "ig_reels_avg_watch_time": 13647,
+    "ig_reels_video_view_total_time": 47180297
    }
   },
   {
@@ -1044,7 +1067,9 @@
     "shares": 13,
     "total_interactions": 148,
     "likes": 126,
-    "comments": 1
+    "comments": 1,
+    "ig_reels_avg_watch_time": 23946,
+    "ig_reels_video_view_total_time": 137691031
    }
   },
   {
@@ -1063,7 +1088,9 @@
     "shares": 23,
     "total_interactions": 275,
     "likes": 241,
-    "comments": 4
+    "comments": 4,
+    "ig_reels_avg_watch_time": 15794,
+    "ig_reels_video_view_total_time": 54031826
    }
   },
   {
@@ -1082,7 +1109,9 @@
     "shares": 128,
     "total_interactions": 884,
     "likes": 701,
-    "comments": 6
+    "comments": 6,
+    "ig_reels_avg_watch_time": 17246,
+    "ig_reels_video_view_total_time": 532523558
    }
   },
   {
@@ -1101,7 +1130,9 @@
     "shares": 15,
     "total_interactions": 259,
     "likes": 231,
-    "comments": 5
+    "comments": 5,
+    "ig_reels_avg_watch_time": 13631,
+    "ig_reels_video_view_total_time": 36559150
    }
   },
   {
@@ -1589,7 +1620,7 @@
    "comments_count": 4,
    "permalink": "https://www.instagram.com/reel/DNEhdNszy5w/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AReDOwMBnuBWL9r4lTNDORB\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"ARNgmvZ0tc4ihfym51Z6BBr\"}}"
    }
   },
   {
@@ -1602,7 +1633,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DNA2p4Azoli/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AWvVQWPuX8GkZct-K8XQs-R\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AdXt6gWN_JHvUdgC4lUZb5P\"}}"
    }
   },
   {
@@ -1615,7 +1646,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/p/DIv_Cj2MWuF/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"ARnc-Kwbbq0xlhfLBke73Zb\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AMasVtcKajo3ZCHp_OGJ8LS\"}}"
    }
   },
   {
@@ -1628,7 +1659,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/p/DIv6gPOsAmm/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AKMBiOc4XQwQ7kW_oyaZv9O\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AOr5hj7jyZrLl34ocZB6vO5\"}}"
    }
   },
   {
@@ -1641,7 +1672,21 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DInAx-KTcnb/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AQ1vAOpZzu76DXw0jRvy-B9\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A1m9YQjhdbBs8HIXElz5pDP\"}}"
+   }
+  }
+ ],
+ "stories": [
+  {
+   "id": "18122665925597437",
+   "media_type": "IMAGE",
+   "timestamp": "2026-12-21T21:38:44+0000",
+   "insights": {
+    "reach": 15,
+    "views": 18,
+    "replies": 2,
+    "shares": 0,
+    "total_interactions": 3
    }
   }
  ]
