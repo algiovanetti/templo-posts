@@ -1,0 +1,25 @@
+name: Coletar métricas
+on:
+  push:
+    paths: ["pedidos/metricas.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publicar
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Coletar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/metricas.py
+      - name: Salvar
+        run: |
+          git config user.name "templo-bot"
+          git config user.email "templo-bot@users.noreply.github.com"
+          git add relatorios
+          git diff --cached --quiet || (git commit -m "Registra métricas" && git pull --rebase -q && git push)
