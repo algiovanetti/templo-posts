@@ -30,9 +30,21 @@ lista = []
 for m in midias.get("data", []):
     ins = get(f"{m['id']}/insights", metric="reach,views,saved,shares,total_interactions,likes,comments")
     m["insights"] = {d["name"]: d.get("values", [{}])[0].get("value") for d in ins.get("data", [])} if "data" in ins else ins
+    if m.get("media_product_type") == "REELS" and len(lista) < 20:
+        extra = get(f"{m['id']}/insights", metric="ig_reels_avg_watch_time,ig_reels_video_view_total_time")
+        if "data" in extra: m["insights"].update({d["name"]: d.get("values", [{}])[0].get("value") for d in extra["data"]})
+        else: m["insights"]["erro_tempo"] = extra.get("erro")
     m["caption"] = (m.get("caption") or "")[:120]
     lista.append(m)
 out["midias"] = lista
+# Stories só ficam disponíveis por 24h, por isso a coleta é diária.
+sts = get("me/stories", fields="id,media_type,timestamp")
+out["stories"] = []
+for st in sts.get("data", []):
+    ins = get(f"{st['id']}/insights", metric="reach,views,replies,shares,total_interactions")
+    st["insights"] = {d["name"]: d.get("values", [{}])[0].get("value") for d in ins.get("data", [])} if "data" in ins else ins
+    out["stories"].append(st)
+if "erro" in sts: out["stories_erro"] = sts["erro"]
 pasta = pathlib.Path("relatorios"); pasta.mkdir(exist_ok=True)
 (pasta / f"metricas-{datetime.date.today().isoformat()}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print("ok", len(lista), "mídias")
