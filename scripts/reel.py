@@ -41,6 +41,44 @@ def cena(base, tela):
     d.regular_polygon((W/2, yy, 12), 4, fill=c)
     return im
 
+VERDE=(70,160,90)
+def cena_quiz(base, c, estado, frac_timer=None):
+    """estado: 'pergunta' | 'timer' | 'resposta'"""
+    im = base.copy(); d = ImageDraw.Draw(im)
+    num = c.get("numero")
+    if num:
+        t = f"PERGUNTA {num}"; f0 = OSW(58)
+        d.text(((W-d.textlength(t, font=f0))/2, 250), t, font=f0, fill=GOLD)
+    f = ANTON(110); linhas = []
+    for par in c["tela"].split("\n"):
+        l = ""
+        for w in par.split():
+            t = (l+" "+w).strip()
+            if d.textlength(t, font=f) <= W-180: l = t
+            else: linhas.append(l); l = w
+        linhas.append(l)
+    y = 370
+    for l in linhas:
+        d.text(((W-d.textlength(l, font=f))/2, y), l, font=f, fill=CREAM); y += 122
+    y += 60; fo = OSW(66)
+    for i, o in enumerate(c["opcoes"]):
+        certa = estado == "resposta" and i == c["certa"]
+        errada = estado == "resposta" and i != c["certa"]
+        fill = VERDE if certa else (30,48,40)
+        d.rounded_rectangle((120, y, W-120, y+130), radius=24, fill=fill, outline=GOLD if not errada else (60,80,70), width=4)
+        letra = "ABC"[i]
+        d.ellipse((150, y+25, 230, y+105), fill=GOLD if not errada else (60,80,70))
+        d.text((190-d.textlength(letra, font=OSW(50))/2, y+30), letra, font=OSW(50), fill=DARK)
+        d.text((260, y+22), o, font=fo, fill=CREAM if not errada else (110,130,120))
+        y += 160
+    if estado == "timer" and frac_timer is not None:
+        bw = int((W-240) * (1-frac_timer))
+        d.rounded_rectangle((120, y+20, W-120, y+50), radius=15, fill=(30,48,40))
+        if bw > 0: d.rounded_rectangle((120, y+20, 120+bw, y+50), radius=15, fill=GOLD)
+        seg = str(max(1, 3-int(frac_timer*3)))
+        fs = ANTON(120); d.text(((W-d.textlength(seg, font=fs))/2, y+70), seg, font=fs, fill=GOLD)
+    return im
+
 def legenda(img, texto):
     d = ImageDraw.Draw(img); f = OSW(64)
     palavras = texto.split(); linhas = []; l = ""
@@ -57,6 +95,25 @@ def legenda(img, texto):
 
 def pedacos(fala, n=4):
     p = fala.split(); return [" ".join(p[i:i+n]) for i in range(0, len(p), n)]
+
+def render_quiz(ff, base, c, dfala, marca, anterior):
+    def marcar(im):
+        d = ImageDraw.Draw(im); t = "@TEMPLODASMEMORIAS"
+        d.text(((W-d.textlength(t, font=marca))/2, H-200), t, font=marca, fill=GOLD); return im
+    fases = [("pergunta", dfala), ("timer", 3.0), ("resposta", 1.8)]
+    ultimo = None; k_total = 0
+    for estado, dur_f in fases:
+        n = int(dur_f*FPS); fixa = None
+        for k in range(n):
+            if estado == "timer":
+                if k % 3 == 0: fixa = marcar(cena_quiz(base, c, "timer", k/n))
+            elif fixa is None:
+                fixa = marcar(cena_quiz(base, c, estado))
+            fr = fixa
+            if anterior is not None and k_total < 8:
+                fr = Image.blend(anterior, fixa, (k_total+1)/8)
+            ff.stdin.write(fr.tobytes()); ultimo = fixa; k_total += 1
+    return ultimo
 
 async def tts(texto, voz, arq):
     import edge_tts
@@ -80,6 +137,8 @@ def main():
                            "-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-crf","20",video], stdin=subprocess.PIPE)
     marca = OSWR(34); anterior = None
     for i, c in enumerate(r["cenas"]):
+        if "opcoes" in c:
+            anterior = render_quiz(ff, base, c, duracoes[i], marca, anterior); continue
         img = cena(base, c["tela"]); d = ImageDraw.Draw(img)
         t = "@TEMPLODASMEMORIAS"; d.text(((W-d.textlength(t, font=marca))/2, H-200), t, font=marca, fill=GOLD)
         n = int(duracoes[i]*FPS); parts = pedacos(c["fala"]); tot = sum(len(p) for p in parts); lim = []; acc = 0
@@ -103,7 +162,10 @@ def main():
     lista = os.path.join(tmp, "a.txt"); sil = os.path.join(tmp, "s.mp3")
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i","anullsrc=r=24000:cl=mono","-t","0.35","-q:a","9",sil], check=True)
     with open(lista, "w") as fl:
-        for a in audios: fl.write(f"file '{a}'\nfile '{sil}'\n")
+        for i, a in enumerate(audios):
+            fl.write(f"file '{a}'\nfile '{sil}'\n")
+            if "opcoes" in r["cenas"][i]:
+                fl.write("".join(f"file '{sil}'\n" for _ in range(int(4.8/0.35)+1)))
     audio = os.path.join(tmp, "a.m4a")
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lista,"-ar","44100","-c:a","aac","-b:a","128k",audio], check=True)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",video,"-i",audio,"-c:v","copy","-c:a","aac","-shortest","-movflags","+faststart",saida], check=True)

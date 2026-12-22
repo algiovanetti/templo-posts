@@ -1,0 +1,11 @@
+{
+ "id": "quiz-copas",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {"tela": "VOCÊ LEMBRA\nDAS COPAS?", "fala": "Teste rápido do Templo: três perguntas sobre as Copas do Brasil. Conta quantas você acertou."},
+  {"numero": 1, "tela": "Quem foi o artilheiro do Brasil na Copa de 2002?", "fala": "Quem foi o artilheiro do Brasil na Copa de dois mil e dois?", "opcoes": ["Rivaldo", "Ronaldo", "Ronaldinho"], "certa": 1},
+  {"numero": 2, "tela": "Em que país o Brasil ganhou o tri em 1970?", "fala": "Em que país o Brasil ganhou o tri, em mil novecentos e setenta?", "opcoes": ["México", "Itália", "Alemanha"], "certa": 0},
+  {"numero": 3, "tela": "Quem era o técnico do tetra em 1994?", "fala": "E pra fechar: quem era o técnico do tetra, em noventa e quatro?", "opcoes": ["Zagallo", "Telê Santana", "Parreira"], "certa": 2},
+  {"tela": "QUANTAS VOCÊ\nACERTOU?", "fala": "E aí, quantas você acertou? Comenta aqui, e marca aquele amigo que acha que sabe tudo de Copa."}
+ ]
+}
