@@ -1,0 +1,1731 @@
+{
+ "coletado_em": "2026-12-25T09:45:42.648817Z",
+ "perfil": {
+  "user_id": "17841473580934243",
+  "username": "templodasmemorias",
+  "account_type": "MEDIA_CREATOR",
+  "followers_count": 1976,
+  "follows_count": 16,
+  "media_count": 65,
+  "id": "34958998380410601"
+ },
+ "conta_diaria": {
+  "reach": {
+   "data": [
+    {
+     "name": "reach",
+     "period": "day",
+     "values": [
+      {
+       "value": 2,
+       "end_time": "2026-11-28T08:00:00+0000"
+      },
+      {
+       "value": 3,
+       "end_time": "2026-11-29T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-11-30T08:00:00+0000"
+      },
+      {
+       "value": 3,
+       "end_time": "2026-12-01T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-02T08:00:00+0000"
+      },
+      {
+       "value": 2,
+       "end_time": "2026-12-03T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-04T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-05T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-06T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-08T08:00:00+0000"
+      },
+      {
+       "value": 48,
+       "end_time": "2026-12-09T08:00:00+0000"
+      },
+      {
+       "value": 34,
+       "end_time": "2026-12-10T08:00:00+0000"
+      },
+      {
+       "value": 46,
+       "end_time": "2026-12-11T08:00:00+0000"
+      },
+      {
+       "value": 19,
+       "end_time": "2026-12-12T08:00:00+0000"
+      },
+      {
+       "value": 15,
+       "end_time": "2026-12-13T08:00:00+0000"
+      },
+      {
+       "value": 21,
+       "end_time": "2026-12-14T08:00:00+0000"
+      },
+      {
+       "value": 8,
+       "end_time": "2026-12-15T08:00:00+0000"
+      },
+      {
+       "value": 14,
+       "end_time": "2026-12-16T08:00:00+0000"
+      },
+      {
+       "value": 18,
+       "end_time": "2026-12-17T08:00:00+0000"
+      },
+      {
+       "value": 21,
+       "end_time": "2026-12-18T08:00:00+0000"
+      },
+      {
+       "value": 14,
+       "end_time": "2026-12-19T08:00:00+0000"
+      },
+      {
+       "value": 20,
+       "end_time": "2026-12-20T08:00:00+0000"
+      },
+      {
+       "value": 17,
+       "end_time": "2026-12-21T08:00:00+0000"
+      },
+      {
+       "value": 30,
+       "end_time": "2026-12-22T08:00:00+0000"
+      },
+      {
+       "value": 77,
+       "end_time": "2026-12-23T08:00:00+0000"
+      },
+      {
+       "value": 188,
+       "end_time": "2026-12-24T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-25T08:00:00+0000"
+      }
+     ],
+     "title": "Reach",
+     "description": "Total number of times the Business Account's media objects have been uniquely viewed",
+     "id": "17841473580934243/insights/reach/day"
+    }
+   ]
+  },
+  "follower_count": {
+   "data": [
+    {
+     "name": "follower_count",
+     "period": "day",
+     "values": [
+      {
+       "value": 1,
+       "end_time": "2026-11-28T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-11-29T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-11-30T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-01T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-02T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-03T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-04T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-05T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-06T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-08T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-09T08:00:00+0000"
+      },
+      {
+       "value": 2,
+       "end_time": "2026-12-10T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-11T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-12T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-13T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-14T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-15T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-16T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-17T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-18T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-19T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-20T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-21T08:00:00+0000"
+      },
+      {
+       "value": 1,
+       "end_time": "2026-12-22T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-23T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-24T08:00:00+0000"
+      },
+      {
+       "value": 0,
+       "end_time": "2026-12-25T08:00:00+0000"
+      }
+     ],
+     "title": "Follower Count",
+     "description": "The number of Instagram accounts that followed you on each day.",
+     "id": "17841473580934243/insights/follower_count/day"
+    }
+   ]
+  }
+ },
+ "conta_total_28d": {
+  "reach": {
+   "data": [
+    {
+     "name": "reach",
+     "period": "day",
+     "title": "Accounts reached",
+     "description": "The number of unique accounts that have seen your content, at least once, including in ads. Content includes posts, stories, reels, videos and live videos. Reach is different from impressions, which may include multiple views of your content by the same accounts. This metric is estimated and in development.",
+     "total_value": {
+      "value": 411
+     },
+     "id": "17841473580934243/insights/reach/day"
+    }
+   ]
+  },
+  "views": {
+   "data": [
+    {
+     "name": "views",
+     "period": "day",
+     "title": "Views",
+     "description": "The number of times your content was played or displayed. Content includes reels, posts, stories.",
+     "total_value": {
+      "value": 783
+     },
+     "id": "17841473580934243/insights/views/day"
+    }
+   ]
+  },
+  "accounts_engaged": {
+   "data": [
+    {
+     "name": "accounts_engaged",
+     "period": "day",
+     "title": "Accounts engaged",
+     "description": "The number of accounts that have interacted with your content, including in ads. Content includes posts, stories, reels, videos and live videos. Interactions can include actions such as likes, saves, comments, shares or replies. These metrics are estimated and in development.",
+     "total_value": {
+      "value": 7
+     },
+     "id": "17841473580934243/insights/accounts_engaged/day"
+    }
+   ]
+  },
+  "total_interactions": {
+   "data": [
+    {
+     "name": "total_interactions",
+     "period": "day",
+     "title": "Content interactions",
+     "description": "The total number of post interactions, story interactions, reels interactions, video interactions and live video interactions, including any interactions on boosted content.",
+     "total_value": {
+      "value": 53
+     },
+     "id": "17841473580934243/insights/total_interactions/day"
+    }
+   ]
+  },
+  "profile_links_taps": {
+   "data": [
+    {
+     "name": "profile_links_taps",
+     "period": "day",
+     "title": "Profile links taps",
+     "description": "The number of taps on your business address, call button, email button and text button.",
+     "total_value": {
+      "value": 0
+     },
+     "id": "17841473580934243/insights/profile_links_taps/day"
+    }
+   ]
+  },
+  "follows_and_unfollows": {
+   "data": [
+    {
+     "name": "follows_and_unfollows",
+     "period": "day",
+     "title": "Follows and unfollows",
+     "description": "The number of accounts that followed you and the number of accounts that unfollowed you or left Instagram in the selected time period.",
+     "id": "17841473580934243/insights/follows_and_unfollows/day"
+    }
+   ]
+  }
+ },
+ "publico": {
+  "age": {
+   "data": [
+    {
+     "name": "follower_demographics",
+     "period": "lifetime",
+     "title": "Follower demographics",
+     "description": "The demographic characteristics of followers, including countries, cities and gender distribution.",
+     "total_value": {
+      "breakdowns": [
+       {
+        "dimension_keys": [
+         "age"
+        ],
+        "results": [
+         {
+          "dimension_values": [
+           "13-17"
+          ],
+          "value": 27
+         },
+         {
+          "dimension_values": [
+           "18-24"
+          ],
+          "value": 89
+         },
+         {
+          "dimension_values": [
+           "25-34"
+          ],
+          "value": 420
+         },
+         {
+          "dimension_values": [
+           "35-44"
+          ],
+          "value": 671
+         },
+         {
+          "dimension_values": [
+           "45-54"
+          ],
+          "value": 468
+         },
+         {
+          "dimension_values": [
+           "55-64"
+          ],
+          "value": 186
+         },
+         {
+          "dimension_values": [
+           "65+"
+          ],
+          "value": 115
+         }
+        ]
+       }
+      ]
+     },
+     "id": "17841473580934243/insights/follower_demographics/lifetime"
+    }
+   ]
+  },
+  "gender": {
+   "data": [
+    {
+     "name": "follower_demographics",
+     "period": "lifetime",
+     "title": "Follower demographics",
+     "description": "The demographic characteristics of followers, including countries, cities and gender distribution.",
+     "total_value": {
+      "breakdowns": [
+       {
+        "dimension_keys": [
+         "gender"
+        ],
+        "results": [
+         {
+          "dimension_values": [
+           "F"
+          ],
+          "value": 520
+         },
+         {
+          "dimension_values": [
+           "M"
+          ],
+          "value": 1269
+         },
+         {
+          "dimension_values": [
+           "U"
+          ],
+          "value": 187
+         }
+        ]
+       }
+      ]
+     },
+     "id": "17841473580934243/insights/follower_demographics/lifetime"
+    }
+   ]
+  },
+  "city": {
+   "data": [
+    {
+     "name": "follower_demographics",
+     "period": "lifetime",
+     "title": "Follower demographics",
+     "description": "The demographic characteristics of followers, including countries, cities and gender distribution.",
+     "total_value": {
+      "breakdowns": [
+       {
+        "dimension_keys": [
+         "city"
+        ],
+        "results": [
+         {
+          "dimension_values": [
+           "São Paulo, São Paulo (state)"
+          ],
+          "value": 106
+         },
+         {
+          "dimension_values": [
+           "São Luís, Maranhão"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Olinda, Pernambuco"
+          ],
+          "value": 9
+         },
+         {
+          "dimension_values": [
+           "Rio de Janeiro, Rio de Janeiro (state)"
+          ],
+          "value": 75
+         },
+         {
+          "dimension_values": [
+           "Contagem, Minas Gerais"
+          ],
+          "value": 12
+         },
+         {
+          "dimension_values": [
+           "Osasco, São Paulo (state)"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Porto Alegre, Rio Grande do Sul"
+          ],
+          "value": 34
+         },
+         {
+          "dimension_values": [
+           "Campo Grande, Mato Grosso do Sul"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Duque de Caxias, Rio de Janeiro (state)"
+          ],
+          "value": 9
+         },
+         {
+          "dimension_values": [
+           "Londrina, Paraná"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "João Pessoa, Paraíba"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Mossoró, Rio Grande do Norte"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "Jandira, São Paulo (state)"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "Chapecó, Santa Catarina"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Teresina, Piauí"
+          ],
+          "value": 10
+         },
+         {
+          "dimension_values": [
+           "Rio Grande, Rio Grande do Sul"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "Recife, Pernambuco"
+          ],
+          "value": 15
+         },
+         {
+          "dimension_values": [
+           "Buenos Aires, Ciudad Autónoma de Buenos Aires"
+          ],
+          "value": 22
+         },
+         {
+          "dimension_values": [
+           "Guarulhos, São Paulo (state)"
+          ],
+          "value": 12
+         },
+         {
+          "dimension_values": [
+           "Santos, São Paulo (state)"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "São Bernardo do Campo, São Paulo (state)"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "Paulista, Pernambuco"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Salvador, Bahia"
+          ],
+          "value": 19
+         },
+         {
+          "dimension_values": [
+           "São João de Meriti, Rio de Janeiro (state)"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Petrolina, Pernambuco"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Jacareí, São Paulo (state)"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Fortaleza, Ceará"
+          ],
+          "value": 17
+         },
+         {
+          "dimension_values": [
+           "Goiânia, Goiás"
+          ],
+          "value": 19
+         },
+         {
+          "dimension_values": [
+           "Manaus, Amazonas"
+          ],
+          "value": 31
+         },
+         {
+          "dimension_values": [
+           "Nova Iguaçu, Rio de Janeiro (state)"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Corrientes, Corrientes"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Caxias do Sul, Rio Grande do Sul"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Governador Valadares, Minas Gerais"
+          ],
+          "value": 7
+         },
+         {
+          "dimension_values": [
+           "Florianópolis, Santa Catarina"
+          ],
+          "value": 9
+         },
+         {
+          "dimension_values": [
+           "Joinville, Santa Catarina"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "Cuiabá, Mato Grosso"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Juiz de Fora, Minas Gerais"
+          ],
+          "value": 10
+         },
+         {
+          "dimension_values": [
+           "Várzea Grande, Mato Grosso"
+          ],
+          "value": 6
+         },
+         {
+          "dimension_values": [
+           "Belo Horizonte, Minas Gerais"
+          ],
+          "value": 41
+         },
+         {
+          "dimension_values": [
+           "São José do Rio Prêto, São Paulo (state)"
+          ],
+          "value": 10
+         },
+         {
+          "dimension_values": [
+           "Santo André, São Paulo (state)"
+          ],
+          "value": 8
+         },
+         {
+          "dimension_values": [
+           "Curitiba, Paraná"
+          ],
+          "value": 14
+         },
+         {
+          "dimension_values": [
+           "Belém, Pará"
+          ],
+          "value": 11
+         },
+         {
+          "dimension_values": [
+           "Campinas, São Paulo (state)"
+          ],
+          "value": 13
+         },
+         {
+          "dimension_values": [
+           "São Gonçalo, Rio de Janeiro (state)"
+          ],
+          "value": 14
+         }
+        ]
+       }
+      ]
+     },
+     "id": "17841473580934243/insights/follower_demographics/lifetime"
+    }
+   ]
+  }
+ },
+ "midias": [
+  {
+   "id": "17969175042257924",
+   "caption": "Você lembra das Copas do Brasil? 🏆⚽\n\nSão três perguntas, com três segundos para responder cada uma. Sem pesquisar!\n\n👉 Co",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-24T14:52:51+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhVddGNTuzu/",
+   "insights": {
+    "reach": 119,
+    "views": 150,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0,
+    "ig_reels_avg_watch_time": 8822,
+    "ig_reels_video_view_total_time": 1146887
+   }
+  },
+  {
+   "id": "17924511903454951",
+   "caption": "O dia em que o Maracanã ficou em silêncio. 🏟️\n\n16 de julho de 1950: o Brasil só precisava empatar com o Uruguai para ser",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-12-23T14:53:59+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhS40P7tsRF/",
+   "insights": {
+    "reach": 103,
+    "views": 118,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "likes": 2,
+    "comments": 0,
+    "ig_reels_avg_watch_time": 9196,
+    "ig_reels_video_view_total_time": 1011623
+   }
+  },
+  {
+   "id": "18124254542070755",
+   "caption": "Os dois maiores camisas 9 que o Brasil viu depois de Pelé? 🤔⚽\n\nRomário: herói do tetra e melhor do mundo em 1994.\nRonald",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-22T14:52:27+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhQT5Q3EUmA/",
+   "insights": {
+    "reach": 4,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "17930702292200585",
+   "caption": "Expulso na semifinal, titular na final, campeão do mundo. 🏆\n\nNa Copa de 1962, sem Pelé, Garrincha carregou o Brasil até ",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-21T14:54:11+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhNvTG7kc5r/",
+   "insights": {
+    "reach": 3,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "17995894974095881",
+   "caption": "Teste de memória do Templo. 🧠🏆\n\nVocê consegue escalar a Seleção campeã do mundo em 1970 sem olhar? Ontem a gente pergunt",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-20T14:48:53+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhLJ4wGHNGr/",
+   "insights": {
+    "reach": 5,
+    "views": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "17923130991556925",
+   "caption": "O debate mais antigo do futebol brasileiro. ⚖️⚽\n\n1970: o tri no México, com Pelé, Tostão, Gérson, Rivellino e Jairzinho.",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-19T14:34:37+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhIjdY4kdv7/",
+   "insights": {
+    "reach": 3,
+    "views": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18122051819039725",
+   "caption": "Há 21 anos, o São Paulo conquistava o mundo pela terceira vez. 🔴⚪⚫\n\n18 de dezembro de 2005: São Paulo 1x0 Liverpool, gol",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-18T14:47:22+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhGAIgnkf2z/",
+   "insights": {
+    "reach": 8,
+    "views": 17,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18114462281260711",
+   "caption": "Médico, capitão da Seleção, líder da Democracia Corinthiana e dono de um calcanhar mágico. 🩺⚽\n\nSócrates foi muito mais q",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-17T14:50:37+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhDbs1ZkcuK/",
+   "insights": {
+    "reach": 1,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18057131165826348",
+   "caption": "Há exatos 14 anos, o Bando de Loucos invadiu o Japão. ⚫⚪\n\n16 de dezembro de 2012, Yokohama: Corinthians 1x0 Chelsea, gol",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-16T14:51:54+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DhA3DagFSND/",
+   "insights": {
+    "reach": 3,
+    "views": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18363013633173247",
+   "caption": "Teste de memória do Templo. 🧠⚽\n\nVocê consegue escalar o Corinthians campeão do mundo em 2012 sem olhar? Tenta antes de p",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-15T15:40:47+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/Dg-X3PkoF3D/",
+   "insights": {
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18141855229649918",
+   "caption": "Antes de Flamengo, Grêmio, São Paulo, Inter e Corinthians, foi o Santos que abriu o caminho. ⚪⚫\n\nCampeão do mundo em 196",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-14T15:57:00+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/Dg706bAHHLe/",
+   "insights": {
+    "reach": 2,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18095759669240329",
+   "caption": "13 de dezembro é um dia sagrado no Templo. ⚽🏆\n\n1981: Flamengo 3x0 Liverpool, com Nunes (2) e Adílio.\n1992: São Paulo 2x1",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-13T15:09:20+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/Dg5KqVZkS_5/",
+   "insights": {
+    "reach": 3,
+    "views": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18139812859741904",
+   "caption": "Um ano depois de vencer o Barcelona, o São Paulo voltou a Tóquio. E venceu o Milan. 🔴⚪⚫\n\n12 de dezembro de 1993: São Pau",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-12T15:05:37+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/Dg2lcRkFkXK/",
+   "insights": {
+    "reach": 2,
+    "views": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "18010672572033833",
+   "caption": "Há exatos 43 anos, Renato Gaúcho levava o Grêmio ao topo do mundo. 🔵⚫⚪\n\n11 de dezembro de 1983, Tóquio: Grêmio 2x1 Hambu",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-11T15:37:59+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/p/Dg0EXIwEc5P/",
+   "insights": {
+    "reach": 6,
+    "views": 10,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "likes": 1,
+    "comments": 1
+   }
+  },
+  {
+   "id": "18089433608715948",
+   "caption": "Ronaldinho, Deco, Iniesta, Puyol. Do outro lado, um gol de Adriano Gabiru. ⚽🔴\n\nEm 17 de dezembro de 2006, o Internaciona",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-10T16:45:45+0000",
+   "like_count": 1,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DgxnUGtILA1/",
+   "insights": {
+    "reach": 10,
+    "views": 11,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": "17990234598102250",
+   "caption": "O Templo das Memórias reabriu as portas. 🏛️⚽\n\nE pra voltar, nada melhor que dezembro: o mês em que os clubes brasileiros",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "timestamp": "2026-12-09T16:23:49+0000",
+   "like_count": 1,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/p/DgvAAm1FAOm/",
+   "insights": {
+    "reach": 3,
+    "views": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "likes": 1,
+    "comments": 1
+   }
+  },
+  {
+   "id": "18098021060046056",
+   "caption": "Mané Garrincha não jogava futebol, ele fazia poesia. Com sua ginga inconfundível e um talento natural que desafiava a ló",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-09T11:49:37+0000",
+   "like_count": 157,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DW6OkEHTJyU/",
+   "insights": {
+    "reach": 1562,
+    "views": 1914,
+    "saved": 4,
+    "shares": 9,
+    "total_interactions": 175,
+    "likes": 157,
+    "comments": 2,
+    "ig_reels_avg_watch_time": 25202,
+    "ig_reels_video_view_total_time": 40172392
+   }
+  },
+  {
+   "id": "18118336045635081",
+   "caption": "Maio de 2019. Semifinal da Champions League. Barcelona contra Liverpool. E então, Lionel Messi, o maestro, nos presenteo",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-08T11:49:57+0000",
+   "like_count": 154,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DW3p4zHzoae/",
+   "insights": {
+    "reach": 3381,
+    "views": 5325,
+    "saved": 10,
+    "shares": 7,
+    "total_interactions": 177,
+    "likes": 154,
+    "comments": 2,
+    "ig_reels_avg_watch_time": 13647,
+    "ig_reels_video_view_total_time": 47180297
+   }
+  },
+  {
+   "id": "17905590315220665",
+   "caption": "Pacaembu, 2002. Um clássico da Copa do Brasil entre Corinthians e Paraná que entrou para a história por um lance que ain",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-07T22:27:26+0000",
+   "like_count": 126,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DW2OBrwTFmo/",
+   "insights": {
+    "reach": 5597,
+    "views": 6502,
+    "saved": 5,
+    "shares": 13,
+    "total_interactions": 148,
+    "likes": 126,
+    "comments": 1,
+    "ig_reels_avg_watch_time": 23946,
+    "ig_reels_video_view_total_time": 137691031
+   }
+  },
+  {
+   "id": "18073238459642470",
+   "caption": "Zlatan Ibrahimović, um nome que dispensa apresentações. Nascido na Suécia em 1981, Zlatan superou uma infância desafiado",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-07T15:57:02+0000",
+   "like_count": 241,
+   "comments_count": 4,
+   "permalink": "https://www.instagram.com/reel/DW1hWCVz38i/",
+   "insights": {
+    "reach": 3397,
+    "views": 4754,
+    "saved": 4,
+    "shares": 23,
+    "total_interactions": 275,
+    "likes": 241,
+    "comments": 4,
+    "ig_reels_avg_watch_time": 15794,
+    "ig_reels_video_view_total_time": 54031826
+   }
+  },
+  {
+   "id": "17947930829982808",
+   "caption": "14 de agosto de 1981: Uma data que ficou marcada na história do futebol europeu por um dos momentos mais chocantes e bru",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-07T11:47:33+0000",
+   "like_count": 701,
+   "comments_count": 6,
+   "permalink": "https://www.instagram.com/reel/DW1E0XUzslI/",
+   "insights": {
+    "reach": 30130,
+    "views": 43240,
+    "saved": 46,
+    "shares": 128,
+    "total_interactions": 884,
+    "likes": 701,
+    "comments": 6
+   }
+  },
+  {
+   "id": "17932622232055422",
+   "caption": "Em 2007, o Real Madrid nos presenteou com uma obra-prima do futebol coletivo que culminou em um golaço de Ruud van Niste",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-02T11:46:15+0000",
+   "like_count": 231,
+   "comments_count": 5,
+   "permalink": "https://www.instagram.com/reel/DWoMqyGzqQw/",
+   "insights": {
+    "reach": 2693,
+    "views": 3780,
+    "saved": 5,
+    "shares": 15,
+    "total_interactions": 259,
+    "likes": 231,
+    "comments": 5
+   }
+  },
+  {
+   "id": "18113744722742462",
+   "caption": "Em 18 de agosto de 2004, o futebol transcendeu o campo e se tornou um símbolo de esperança e união no \"Jogo da Paz\" entr",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-04-01T00:59:29+0000",
+   "like_count": 247,
+   "comments_count": 5,
+   "permalink": "https://www.instagram.com/reel/DWkd482zKc8/",
+   "insights": {
+    "reach": 3269,
+    "views": 4958,
+    "saved": 7,
+    "shares": 28,
+    "total_interactions": 295,
+    "likes": 247,
+    "comments": 5
+   }
+  },
+  {
+   "id": "18100494421979710",
+   "caption": "Ah, os anos 2000! Uma década que marcou o futebol brasileiro com uma chuva de golaços inesquecíveis e a genialidade de c",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-03-30T22:12:42+0000",
+   "like_count": 821,
+   "comments_count": 13,
+   "permalink": "https://www.instagram.com/reel/DWhl5QozHkm/",
+   "insights": {
+    "reach": 11998,
+    "views": 13803,
+    "saved": 8,
+    "shares": 117,
+    "total_interactions": 967,
+    "likes": 821,
+    "comments": 13
+   }
+  },
+  {
+   "id": "18098486443794555",
+   "caption": "Uma noite de 13 de junho de 2007, na mística Bombonera, Grêmio e Boca Juniors se enfrentavam na ida da final da Libertad",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-03-25T23:47:49+0000",
+   "like_count": 12155,
+   "comments_count": 1993,
+   "permalink": "https://www.instagram.com/reel/DWU46obTbil/",
+   "insights": {
+    "reach": 368390,
+    "views": 521643,
+    "saved": 2037,
+    "shares": 16322,
+    "total_interactions": 33205,
+    "likes": 12155,
+    "comments": 1993
+   }
+  },
+  {
+   "id": "18142206439499849",
+   "caption": "Dispensado por ser \"pequeno demais\", trabalhando 12 horas por dia em uma fábrica e jogando de tornozeleira eletrônica na",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2026-03-25T12:13:45+0000",
+   "like_count": 12130,
+   "comments_count": 64,
+   "permalink": "https://www.instagram.com/reel/DWTpcWaTBqB/",
+   "insights": {
+    "reach": 104064,
+    "views": 155599,
+    "saved": 495,
+    "shares": 2264,
+    "total_interactions": 15279,
+    "likes": 12130,
+    "comments": 64
+   }
+  },
+  {
+   "id": "18031421786548463",
+   "caption": "Prepare-se para reviver a história de um dos personagens mais singulares do futebol mundial! 🧤⚽ Jorge Campos não era ape",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-12-01T11:12:39+0000",
+   "like_count": 92,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DRt_2B1k2aN/",
+   "insights": {
+    "reach": 1256,
+    "views": 1560,
+    "saved": 0,
+    "shares": 3,
+    "total_interactions": 97,
+    "likes": 92,
+    "comments": 1
+   }
+  },
+  {
+   "id": "17990343752734405",
+   "caption": "Prepare-se para reviver a época em que o futebol brasileiro era pura ousadia! 🚀 Neymar, o Menino da Vila, surgia para o ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-11-26T11:29:23+0000",
+   "like_count": 95,
+   "comments_count": 3,
+   "permalink": "https://www.instagram.com/reel/DRhJw5tE1ya/",
+   "insights": {
+    "reach": 1283,
+    "views": 1541,
+    "saved": 1,
+    "shares": 9,
+    "total_interactions": 108,
+    "likes": 95,
+    "comments": 3
+   }
+  },
+  {
+   "id": "18091721278715400",
+   "caption": "Prepare-se para uma dose de pura ousadia e talento com Edmundo, o \"Animal\"! Um minuto de dribles desconcertantes, jogada",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-11-01T15:28:44+0000",
+   "like_count": 89,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DQhNTSPk8UE/",
+   "insights": {
+    "reach": 1632,
+    "views": 1786,
+    "saved": 1,
+    "shares": 24,
+    "total_interactions": 118,
+    "likes": 89,
+    "comments": 2
+   }
+  },
+  {
+   "id": "18386899495130150",
+   "caption": "Um lance que ficou na garganta! 💔 Em 1998, na final do Mundial contra o Real Madrid, Felipe, o Maestro, protagonizou um ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-10-04T12:30:47+0000",
+   "like_count": 172,
+   "comments_count": 3,
+   "permalink": "https://www.instagram.com/reel/DPYyrdpk9VB/",
+   "insights": {
+    "reach": 7085,
+    "views": 9629,
+    "saved": 0,
+    "shares": 22,
+    "total_interactions": 198,
+    "likes": 172,
+    "comments": 3
+   }
+  },
+  {
+   "id": "18137499910439127",
+   "caption": "O dia em que um atacante virou herói no gol! 🧤⚽️ Em 1988, no clássico Palmeiras x Flamengo, o atacante Gaúcho foi para d",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-09-15T23:59:32+0000",
+   "like_count": 102,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DOpGZBVEx8g/",
+   "insights": {
+    "reach": 2726,
+    "views": 3104,
+    "saved": 5,
+    "shares": 22,
+    "total_interactions": 131,
+    "likes": 102,
+    "comments": 2
+   }
+  },
+  {
+   "id": "17943582492023420",
+   "caption": "Prepare-se para uma aula de oportunismo e genialidade com o Baixinho! Romário, o artilheiro implacável, era um terror pa",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-09-08T22:05:25+0000",
+   "like_count": 38,
+   "comments_count": 6,
+   "permalink": "https://www.instagram.com/reel/DOW3tu5E2Jh/",
+   "insights": {
+    "reach": 967,
+    "views": 1078,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 47,
+    "likes": 38,
+    "comments": 6
+   }
+  },
+  {
+   "id": "18077609545997083",
+   "caption": "\"Nunca uma letra fez tanto sentido...\" 🇧🇷✨ Prepare-se para uma viagem no tempo e reviva a era de ouro da Seleção Brasile",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-09-03T22:50:07+0000",
+   "like_count": 35121,
+   "comments_count": 603,
+   "permalink": "https://www.instagram.com/reel/DOKE2RQk9DN/",
+   "insights": {
+    "reach": 256997,
+    "views": 322980,
+    "saved": 1454,
+    "shares": 11537,
+    "total_interactions": 50612,
+    "likes": 35121,
+    "comments": 603
+   }
+  },
+  {
+   "id": "17842648110566681",
+   "caption": "Prepare-se para uma reflexão sobre um dos maiores talentos que o Brasil já viu! Alex, o Maestro, brilhou intensamente no",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-09-01T22:45:21+0000",
+   "like_count": 259,
+   "comments_count": 13,
+   "permalink": "https://www.instagram.com/reel/DOE6sfGE6bx/",
+   "insights": {
+    "reach": 5450,
+    "views": 6006,
+    "saved": 4,
+    "shares": 31,
+    "total_interactions": 307,
+    "likes": 259,
+    "comments": 13
+   }
+  },
+  {
+   "id": "18088120795758601",
+   "caption": "Prepare-se para reviver a magia do ataque mais avassalador que o futebol já viu: o trio MSN do Barcelona! Messi, Suárez ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-28T23:02:24+0000",
+   "like_count": 274,
+   "comments_count": 7,
+   "permalink": "https://www.instagram.com/reel/DN6pgroEzL9/",
+   "insights": {
+    "reach": 4668,
+    "views": 5910,
+    "saved": 5,
+    "shares": 37,
+    "total_interactions": 329,
+    "likes": 274,
+    "comments": 7
+   }
+  },
+  {
+   "id": "18087172159631293",
+   "caption": "Quem lembra dessa? 🤩 Em 2002, a Nike reuniu um timaço de lendas como Henry, Totti, Figo, Roberto Carlos, Ronaldinho, Ron",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-23T15:26:18+0000",
+   "like_count": 222,
+   "comments_count": 9,
+   "permalink": "https://www.instagram.com/reel/DNs9UI55h5t/",
+   "insights": {
+    "reach": 3510,
+    "views": 4014,
+    "saved": 10,
+    "shares": 59,
+    "total_interactions": 301,
+    "likes": 222,
+    "comments": 9
+   }
+  },
+  {
+   "id": "17950749924006601",
+   "caption": "ÚNICO RONALDO? 🤔 Prepare-se para uma aula de futebol arte com o Fenômeno! Dribles desconcertantes, arrancadas imparáveis",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-19T00:05:46+0000",
+   "like_count": 137,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DNhAxshzqcC/",
+   "insights": {
+    "reach": 1920,
+    "views": 2457,
+    "saved": 4,
+    "shares": 42,
+    "total_interactions": 186,
+    "likes": 137,
+    "comments": 2
+   }
+  },
+  {
+   "id": "18014522246775478",
+   "caption": "Qual o Puskás mais bonito? 🏆⚽️ Prepare-se para uma viagem no tempo pelos gols mais espetaculares da história recente do ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-15T23:22:26+0000",
+   "like_count": 150,
+   "comments_count": 3,
+   "permalink": "https://www.instagram.com/reel/DNZNgB7zpyi/",
+   "insights": {
+    "reach": 1978,
+    "views": 2587,
+    "saved": 2,
+    "shares": 5,
+    "total_interactions": 160,
+    "likes": 150,
+    "comments": 3
+   }
+  },
+  {
+   "id": "18319198777238613",
+   "caption": "Seria esse o maior duelo de craques em solo brasileiro? 🤔 Em 2011, Santos e Flamengo nos presentearam com um 5x4 inesque",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-14T23:00:26+0000",
+   "like_count": 174,
+   "comments_count": 4,
+   "permalink": "https://www.instagram.com/reel/DNWmMLSzNBB/",
+   "insights": {
+    "reach": 1989,
+    "views": 2637,
+    "saved": 1,
+    "shares": 19,
+    "total_interactions": 199,
+    "likes": 174,
+    "comments": 4
+   }
+  },
+  {
+   "id": "18066803519269855",
+   "caption": "Qual o mais bonito? 🤔 Prepare-se para uma dose tripla de pura magia! Ozil, CR7 e Neymar - três craques, três golaços que",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-13T23:27:46+0000",
+   "like_count": 7606,
+   "comments_count": 979,
+   "permalink": "https://www.instagram.com/reel/DNUEgUJThSs/",
+   "insights": {
+    "reach": 42470,
+    "views": 53983,
+    "saved": 59,
+    "shares": 474,
+    "total_interactions": 9155,
+    "likes": 7606,
+    "comments": 979
+   }
+  },
+  {
+   "id": "18096935812614196",
+   "caption": "DA SÉRIE: MERECIA O PUSKÁS? 🚀 Em 2013, Everton Ribeiro pintava e bordava com a camisa do Cruzeiro, e esse golaço contra ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-12T22:55:30+0000",
+   "like_count": 220,
+   "comments_count": 8,
+   "permalink": "https://www.instagram.com/reel/DNRcEHozlOV/",
+   "insights": {
+    "reach": 3032,
+    "views": 3703,
+    "saved": 1,
+    "shares": 8,
+    "total_interactions": 237,
+    "likes": 220,
+    "comments": 8
+   }
+  },
+  {
+   "id": "18051762122530196",
+   "caption": "21 de fevereiro de 1998 - O dia em que Roberto Carlos desafiou as leis da física! ⚽️🚀 Contra o Tenerife, pelo Campeonato",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-11T20:48:58+0000",
+   "like_count": 53,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DNOozS8TIXZ/",
+   "insights": {
+    "reach": 2470,
+    "views": 3369,
+    "saved": 1,
+    "shares": 2,
+    "total_interactions": 58,
+    "likes": 53,
+    "comments": 1
+   }
+  },
+  {
+   "id": "18088206301771008",
+   "caption": "Uma atuação para a história! ✨ Há quase 13 anos, em 2012, o jovem Neymar Jr. protagonizava um espetáculo inesquecível co",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-10T13:09:20+0000",
+   "like_count": 86,
+   "comments_count": 1,
+   "permalink": "https://www.instagram.com/reel/DNLPZntT2sK/",
+   "insights": {
+    "reach": 2592,
+    "views": 2958,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 88,
+    "likes": 86,
+    "comments": 1
+   }
+  },
+  {
+   "id": "18056237561609719",
+   "caption": "Sim, craques também usam luvas! 🧤⚽️ Prepare-se para reviver a muralha que foi Dida, um dos maiores goleiros da história ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-09T22:15:52+0000",
+   "like_count": 176,
+   "comments_count": 4,
+   "permalink": "https://www.instagram.com/reel/DNJpGv6TsPV/",
+   "insights": {
+    "reach": 2884,
+    "views": 3509,
+    "saved": 4,
+    "shares": 58,
+    "total_interactions": 242,
+    "likes": 176,
+    "comments": 4
+   }
+  },
+  {
+   "id": "17943107756907849",
+   "caption": "Prepare-se para uma dose cavalar de nostalgia e genialidade! ⚽️✨ Um minuto de pura arte e ousadia, com lances que humilh",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-09T21:59:43+0000",
+   "like_count": 262,
+   "comments_count": 8,
+   "permalink": "https://www.instagram.com/reel/DNJnTHbTRNE/",
+   "insights": {
+    "reach": 2583,
+    "views": 3284,
+    "saved": 10,
+    "shares": 26,
+    "total_interactions": 308,
+    "likes": 262,
+    "comments": 8
+   }
+  },
+  {
+   "id": "18091697335677435",
+   "caption": "Reviva a magia! ✨ Há 20 anos, o Fenômeno dava um show à parte no clássico Brasil x Argentina pelas Eliminatórias de 2004",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-08T23:54:00+0000",
+   "like_count": 239,
+   "comments_count": 5,
+   "permalink": "https://www.instagram.com/reel/DNHPjOYzns5/",
+   "insights": {
+    "reach": 3720,
+    "views": 4328,
+    "saved": 2,
+    "shares": 45,
+    "total_interactions": 291,
+    "likes": 239,
+    "comments": 5
+   }
+  },
+  {
+   "id": "18075853849943629",
+   "caption": "✨🎩 Quando a bola chegava nos pés dele, era pura mágica.\nDribles desconcertantes, passes precisos e aquela visão de jogo ",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-08T11:40:49+0000",
+   "like_count": 66,
+   "comments_count": 2,
+   "permalink": "https://www.instagram.com/reel/DNF7pUFTsLI/",
+   "insights": {
+    "reach": 904,
+    "views": 1147,
+    "saved": 2,
+    "shares": 3,
+    "total_interactions": 73,
+    "likes": 66,
+    "comments": 2
+   }
+  },
+  {
+   "id": "18100633771591166",
+   "caption": "Prepare-se para reviver a magia! Dois minutos de pura genialidade com os lances mais incríveis do bruxo Ronaldinho Gaúch",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-07T22:32:58+0000",
+   "like_count": 170,
+   "comments_count": 4,
+   "permalink": "https://www.instagram.com/reel/DNEhdNszy5w/",
+   "insights": {
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AhX6EdGRb9BgjH-BpiYYTRg\"}}"
+   }
+  },
+  {
+   "id": "18074473486990018",
+   "caption": "Sim, você pode não acreditar, mas o Pé de Anjo só teve 4 jogos com a camisa do Brasil! Uma prova de que, mesmo com um ta",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-08-06T12:23:09+0000",
+   "like_count": 5,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DNA2p4Azoli/",
+   "insights": {
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A4GPjH13iuW7Q437O2gSnu6\"}}"
+   }
+  },
+  {
+   "id": "18102151180516237",
+   "caption": "Antes da Libertadores existir, um clube brasileiro já desbravava o continente.\n\nEm 1948, o Vasco da Gama fez história ao",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "timestamp": "2025-04-22T13:01:00+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DIv_Cj2MWuF/",
+   "insights": {
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A4I6iOYY5BbJ0bJvBC7f9Yf\"}}"
+   }
+  },
+  {
+   "id": "18041555579618704",
+   "caption": "Antes da Copa do Mundo, já éramos campeões.\n\nEm 1919, no Estádio das Laranjeiras (RJ), o Brasil conquistava sua primeira",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "timestamp": "2025-04-22T12:21:22+0000",
+   "like_count": 2,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/p/DIv6gPOsAmm/",
+   "insights": {
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"Am21OOJW8nhggKWj16Vx3Em\"}}"
+   }
+  },
+  {
+   "id": "18368795335192687",
+   "caption": "🇧🇷 O dia em que um país inteiro sentiu o silêncio.\n16 de julho de 1950 não foi apenas uma derrota. Foi o choque, a trist",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "timestamp": "2025-04-19T01:23:19+0000",
+   "like_count": 4,
+   "comments_count": 0,
+   "permalink": "https://www.instagram.com/reel/DInAx-KTcnb/",
+   "insights": {
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AZpnzNls_34HizREx8HLbau\"}}"
+   }
+  }
+ ],
+ "stories": [
+  {
+   "id": "18031911776948213",
+   "media_type": "VIDEO",
+   "timestamp": "2026-12-24T21:36:09+0000",
+   "insights": {
+    "reach": 15,
+    "views": 16,
+    "replies": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  }
+ ]
+}
