@@ -1,10 +1,10 @@
 {
- "coletado_em": "2026-12-25T09:45:42.648817Z",
+ "coletado_em": "2026-12-25T11:48:52.451106Z",
  "perfil": {
   "user_id": "17841473580934243",
   "username": "templodasmemorias",
   "account_type": "MEDIA_CREATOR",
-  "followers_count": 1976,
+  "followers_count": 1975,
   "follows_count": 16,
   "media_count": 65,
   "id": "34958998380410601"
@@ -125,7 +125,7 @@
        "end_time": "2026-12-24T08:00:00+0000"
       },
       {
-       "value": 1,
+       "value": 2,
        "end_time": "2026-12-25T08:00:00+0000"
       }
      ],
@@ -270,7 +270,7 @@
      "title": "Accounts reached",
      "description": "The number of unique accounts that have seen your content, at least once, including in ads. Content includes posts, stories, reels, videos and live videos. Reach is different from impressions, which may include multiple views of your content by the same accounts. This metric is estimated and in development.",
      "total_value": {
-      "value": 411
+      "value": 412
      },
      "id": "17841473580934243/insights/reach/day"
     }
@@ -284,7 +284,7 @@
      "title": "Views",
      "description": "The number of times your content was played or displayed. Content includes reels, posts, stories.",
      "total_value": {
-      "value": 783
+      "value": 784
      },
      "id": "17841473580934243/insights/views/day"
     }
@@ -753,15 +753,15 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DhVddGNTuzu/",
    "insights": {
-    "reach": 119,
-    "views": 150,
+    "reach": 120,
+    "views": 151,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
     "likes": 1,
     "comments": 0,
-    "ig_reels_avg_watch_time": 8822,
-    "ig_reels_video_view_total_time": 1146887
+    "ig_reels_avg_watch_time": 8763,
+    "ig_reels_video_view_total_time": 1147961
    }
   },
   {
@@ -1236,7 +1236,7 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "timestamp": "2026-03-25T12:13:45+0000",
-   "like_count": 12130,
+   "like_count": 12129,
    "comments_count": 64,
    "permalink": "https://www.instagram.com/reel/DWTpcWaTBqB/",
    "insights": {
@@ -1244,8 +1244,8 @@
     "views": 155599,
     "saved": 495,
     "shares": 2264,
-    "total_interactions": 15279,
-    "likes": 12130,
+    "total_interactions": 15278,
+    "likes": 12129,
     "comments": 64
    }
   },
@@ -1658,7 +1658,7 @@
    "comments_count": 4,
    "permalink": "https://www.instagram.com/reel/DNEhdNszy5w/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AhX6EdGRb9BgjH-BpiYYTRg\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A4SjeGIfoHdJEOAEgWBTDy1\"}}"
    }
   },
   {
@@ -1671,7 +1671,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DNA2p4Azoli/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A4GPjH13iuW7Q437O2gSnu6\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AAHPw85c8ZabZOOyABJUSmi\"}}"
    }
   },
   {
@@ -1684,7 +1684,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/p/DIv_Cj2MWuF/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"A4I6iOYY5BbJ0bJvBC7f9Yf\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AfqWGP0zj9SLC8F4PZd0EEe\"}}"
    }
   },
   {
@@ -1697,7 +1697,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/p/DIv6gPOsAmm/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"Am21OOJW8nhggKWj16Vx3Em\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AXeU2hKMyhdjIxdY4GHCP89\"}}"
    }
   },
   {
@@ -1710,7 +1710,7 @@
    "comments_count": 0,
    "permalink": "https://www.instagram.com/reel/DInAx-KTcnb/",
    "insights": {
-    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"AZpnzNls_34HizREx8HLbau\"}}"
+    "erro": "{\"error\":{\"message\":\"The media was posted before the most recent time that the user's account was converted to a business account from a personal account.\",\"type\":\"IGApiException\",\"code\":100,\"error_subcode\":2108006,\"fbtrace_id\":\"ARq2zbLApy6C5ZbbkMZ3n1W\"}}"
    }
   }
  ],
