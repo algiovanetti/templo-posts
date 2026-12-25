@@ -174,6 +174,7 @@ def main():
             ff.stdin.write(last)
         anterior = last_img
     ff.stdin.close(); ff.wait()
+    json.dump([round(int(x*FPS)/FPS, 3) for x in duracoes], open(os.path.splitext(saida)[0] + ".tempos.json", "w"))
     if sem_voz:
         os.replace(video, saida); return
     lista = os.path.join(tmp, "a.txt")

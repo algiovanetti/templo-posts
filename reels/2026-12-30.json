@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-30",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "O VASCO JOGOU\nUMA FINAL COM\nA MARCA DO SBT",
+   "fala": "O Vasco já jogou uma final com a marca do SBT no peito."
+  },
+  {
+   "tela": "E QUEM\nTRANSMITIA\nERA A GLOBO",
+   "fala": "E quem transmitia o jogo era a Globo."
+  },
+  {
+   "tela": "30/12/2000",
+   "fala": "Em trinta de dezembro de dois mil, o alambrado de São Januário cedeu e a final parou."
+  },
+  {
+   "tela": "A RESPOSTA\nDE EURICO",
+   "fala": "Eurico Miranda não gostou da cobertura da Globo e respondeu na camisa."
+  },
+  {
+   "tela": "VASCO\n3 x 1\nSÃO CAETANO",
+   "fala": "No novo jogo, no Maracanã, Vasco três a um. Campeão."
+  },
+  {
+   "tela": "VOCÊ LEMBRA\nDESSA CAMISA?",
+   "fala": "Você lembra dessa camisa?"
+  }
+ ]
+}

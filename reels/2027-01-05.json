@@ -1,0 +1,30 @@
+{
+ "id": "2027-01-05",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "EUSÉBIO,\nO BENFICA E\nUM BRASILEIRO",
+   "fala": "Eusébio foi parar no Benfica por causa de um brasileiro, numa barbearia."
+  },
+  {
+   "tela": "BAUER",
+   "fala": "Bauer, ídolo do São Paulo, viu o garoto jogar em Moçambique."
+  },
+  {
+   "tela": "A BARBEARIA\nEM LISBOA",
+   "fala": "Em Lisboa, contou tudo ao técnico do Benfica."
+  },
+  {
+   "tela": "1962:\nCAMPEÃO\nDA EUROPA",
+   "fala": "O Benfica foi buscar. Em sessenta e dois, ele fez dois gols na final europeia."
+  },
+  {
+   "tela": "1966:\nBRASIL FORA\nDA COPA",
+   "fala": "Quatro anos depois, fez mais dois e ajudou a tirar o Brasil da Copa."
+  },
+  {
+   "tela": "JÁ CONHECIA\nESSA?",
+   "fala": "Já conhecia essa?"
+  }
+ ]
+}

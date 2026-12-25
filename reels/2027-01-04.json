@@ -1,0 +1,47 @@
+{
+ "id": "2027-01-04",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "QUEM ERGUEU\nA TAÇA?",
+   "fala": "Quem ergueu a taça? Três perguntas."
+  },
+  {
+   "numero": 1,
+   "tela": "Quem era o capitão do penta, em 2002?",
+   "fala": "Quem era o capitão do penta, em dois mil e dois?",
+   "opcoes": [
+    "Ronaldo",
+    "Cafu",
+    "Roberto Carlos"
+   ],
+   "certa": 1
+  },
+  {
+   "numero": 2,
+   "tela": "Quem era o capitão do tetra, em 1994?",
+   "fala": "Quem era o capitão do tetra, em noventa e quatro?",
+   "opcoes": [
+    "Dunga",
+    "Romário",
+    "Taffarel"
+   ],
+   "certa": 0
+  },
+  {
+   "numero": 3,
+   "tela": "Quem ergueu a primeira taça, em 1958?",
+   "fala": "E quem ergueu a primeira, em mil novecentos e cinquenta e oito?",
+   "opcoes": [
+    "Pelé",
+    "Didi",
+    "Bellini"
+   ],
+   "certa": 2
+  },
+  {
+   "tela": "ACERTOU\nOS TRÊS?",
+   "fala": "Acertou os três? Comenta aqui e marca um amigo."
+  }
+ ]
+}

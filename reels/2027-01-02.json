@@ -1,0 +1,47 @@
+{
+ "id": "2027-01-02",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "QUIZ DA\nLIBERTADORES",
+   "fala": "Quiz da Libertadores. Três perguntas."
+  },
+  {
+   "numero": 1,
+   "tela": "Qual foi o primeiro brasileiro campeão da Libertadores?",
+   "fala": "Qual foi o primeiro clube brasileiro campeão da Libertadores?",
+   "opcoes": [
+    "Palmeiras",
+    "Santos",
+    "Cruzeiro"
+   ],
+   "certa": 1
+  },
+  {
+   "numero": 2,
+   "tela": "Quem venceu a Libertadores no ano do seu centenário?",
+   "fala": "Quem venceu a Libertadores no ano do seu centenário?",
+   "opcoes": [
+    "Vasco",
+    "Grêmio",
+    "Flamengo"
+   ],
+   "certa": 0
+  },
+  {
+   "numero": 3,
+   "tela": "Quem fez os dois gols do Flamengo na final de 2019?",
+   "fala": "Quem fez os dois gols do Flamengo na final de dois mil e dezenove?",
+   "opcoes": [
+    "Bruno Henrique",
+    "Arrascaeta",
+    "Gabigol"
+   ],
+   "certa": 2
+  },
+  {
+   "tela": "QUANTAS VOCÊ\nACERTOU?",
+   "fala": "Quantas você acertou? Comenta aqui, com o nome do seu time."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-31",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "DE QUEM É\nO APELIDO?",
+   "fala": "De quem é o apelido? Três perguntas."
+  },
+  {
+   "numero": 1,
+   "tela": "Quem era o Galinho de Quintino?",
+   "fala": "Quem era o Galinho de Quintino?",
+   "opcoes": [
+    "Zico",
+    "Júnior",
+    "Bebeto"
+   ],
+   "certa": 0
+  },
+  {
+   "numero": 2,
+   "tela": "Quem era o Diamante Negro?",
+   "fala": "Quem era o Diamante Negro?",
+   "opcoes": [
+    "Garrincha",
+    "Didi",
+    "Leônidas"
+   ],
+   "certa": 2
+  },
+  {
+   "numero": 3,
+   "tela": "Quem era a Enciclopédia do Futebol?",
+   "fala": "E quem era a Enciclopédia do Futebol?",
+   "opcoes": [
+    "Djalma Santos",
+    "Nílton Santos",
+    "Zizinho"
+   ],
+   "certa": 1
+  },
+  {
+   "tela": "ACERTOU\nOS TRÊS?",
+   "fala": "Acertou os três? Comenta aqui, e feliz ano novo!"
+  }
+ ]
+}

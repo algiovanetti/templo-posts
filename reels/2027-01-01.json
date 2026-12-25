@@ -1,0 +1,30 @@
+{
+ "id": "2027-01-01",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "RIVELLINO\nNÃO INVENTOU\nO ELÁSTICO",
+   "fala": "O drible mais famoso de Rivellino não foi inventado por ele."
+  },
+  {
+   "tela": "SÉRGIO\nECHIGO",
+   "fala": "Quem criou o elástico foi Sérgio Echigo, colega dele no Corinthians."
+  },
+  {
+   "tela": "ELE VIU\nNO TREINO",
+   "fala": "Rivellino viu no treino, aprendeu e fez do seu jeito."
+  },
+  {
+   "tela": "O INVENTOR\nAPROVOU",
+   "fala": "Echigo disse que ele tinha aperfeiçoado o drible."
+  },
+  {
+   "tela": "1º DE JANEIRO\nDE 1946",
+   "fala": "E o dono do elástico mais famoso nasceu num primeiro de janeiro."
+  },
+  {
+   "tela": "RIVELLINO OU\nRONALDINHO?",
+   "fala": "Quem fazia melhor: Rivellino ou Ronaldinho?"
+  }
+ ]
+}

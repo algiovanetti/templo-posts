@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-03",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "O CRIADOR DA\nAMARELINHA\nTORCIA PARA\nO URUGUAI",
+   "fala": "O homem que criou a camisa amarela do Brasil torcia para o Uruguai."
+  },
+  {
+   "tela": "ADEUS,\nCAMISA BRANCA",
+   "fala": "Depois da derrota de mil novecentos e cinquenta, a camisa branca ficou marcada."
+  },
+  {
+   "tela": "O CONCURSO\nDE 1953",
+   "fala": "Um jornal fez um concurso para trocar o uniforme. Ganhou um jovem gaúcho: Aldyr Schlee."
+  },
+  {
+   "tela": "JAGUARÃO,\nNA FRONTEIRA",
+   "fala": "Ele nasceu na fronteira com o Uruguai, e a paixão dele era a Celeste."
+  },
+  {
+   "tela": "VOCÊ SABIA\nDESSA?",
+   "fala": "Você sabia dessa? Manda para quem não sabe."
+  }
+ ]
+}

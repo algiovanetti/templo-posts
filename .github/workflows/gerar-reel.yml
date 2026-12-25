@@ -11,7 +11,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -25,10 +25,8 @@ jobs:
           mkdir -p previa
           for r in reels/*.json; do
             n=$(basename "$r" .json)
-            if [ ! -f "previa/$n.mp4" ]; then
-              python scripts/reel.py "$r" "previa/$n.mp4"
-            fi
-          done
+            [ -f "previa/$n.mp4" ] || echo "$n"
+          done | xargs -r -P 4 -I{} python scripts/reel.py "reels/{}.json" "previa/{}.mp4"
       - name: Salvar
         run: |
           git config user.name "templo-bot"
