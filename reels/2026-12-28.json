@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-28",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "VAIADO POR\nEVITAR UM\nGOL DE PELÉ",
+   "fala": "Um zagueiro do Bahia foi vaiado por evitar um gol de Pelé."
+  },
+  {
+   "tela": "SERIA O\nGOL 1000",
+   "fala": "Seria o milésimo. Nildo tirou a bola em cima da linha, e a Fonte Nova vaiou."
+  },
+  {
+   "tela": "TRÊS DIAS\nDEPOIS",
+   "fala": "Três dias depois, no Maracanã, pênalti para o Santos contra o Vasco."
+  },
+  {
+   "tela": "GOL 1000",
+   "fala": "O goleiro Andrada ainda tocou na bola, mas ela entrou."
+  },
+  {
+   "tela": "PARA AS\nCRIANÇAS",
+   "fala": "Pelé dedicou o gol às crianças do Brasil."
+  },
+  {
+   "tela": "VOCÊ SABIA\nDESSA?",
+   "fala": "Você sabia dessa?"
+  }
+ ]
+}

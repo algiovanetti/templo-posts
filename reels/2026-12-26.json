@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-26",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "ZICO CHEGOU\nAO FLAMENGO\nCOM 35 QUILOS",
+   "fala": "Zico chegou ao Flamengo com trinta e cinco quilos."
+  },
+  {
+   "tela": "1967",
+   "fala": "Em sessenta e sete, um radialista levou o garoto de catorze anos para treinar no clube."
+  },
+  {
+   "tela": "TIME OU\nBERÇÁRIO?",
+   "fala": "O técnico da base reclamou: queria montar um time, não um berçário."
+  },
+  {
+   "tela": "O MAIOR\nARTILHEIRO DO\nFLAMENGO",
+   "fala": "O menino ficou, e virou o maior artilheiro da história do Flamengo."
+  },
+  {
+   "tela": "QUAL GOL\nDO ZICO?",
+   "fala": "Qual gol do Zico você nunca esqueceu?"
+  }
+ ]
+}

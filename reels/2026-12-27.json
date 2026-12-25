@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-27",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "QUIZ\nDO TETRA",
+   "fala": "Quiz do tetra. Três perguntas."
+  },
+  {
+   "numero": 1,
+   "tela": "Contra quem foi a final da Copa de 1994?",
+   "fala": "Contra quem foi a final da Copa de noventa e quatro?",
+   "opcoes": [
+    "Holanda",
+    "Itália",
+    "Suécia"
+   ],
+   "certa": 1
+  },
+  {
+   "numero": 2,
+   "tela": "Quem errou o último pênalti da final?",
+   "fala": "Quem errou o último pênalti da final?",
+   "opcoes": [
+    "Baresi",
+    "Massaro",
+    "Roberto Baggio"
+   ],
+   "certa": 2
+  },
+  {
+   "numero": 3,
+   "tela": "Quem entrou no lugar de Jorginho na final?",
+   "fala": "E quem entrou no lugar de Jorginho na final?",
+   "opcoes": [
+    "Cafu",
+    "Viola",
+    "Leonardo"
+   ],
+   "certa": 0
+  },
+  {
+   "tela": "QUANTAS VOCÊ\nACERTOU?",
+   "fala": "Quantas você acertou? Comenta aqui e marca um amigo."
+  }
+ ]
+}
