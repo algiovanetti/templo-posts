@@ -148,7 +148,10 @@ def main():
             duracoes.append(max(2.0, len(c["fala"])/15))
         else:
             a = os.path.join(tmp, f"{i}.mp3"); asyncio.run(tts(c["fala"], r["voz"], a))
-            audios.append(a); duracoes.append(dur(a) + 0.35)
+            b = os.path.join(tmp, f"{i}-corte.wav")  # tira o silêncio que a voz deixa no começo e no fim
+            corte = "silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+            subprocess.run(["ffmpeg","-y","-nostdin","-loglevel","error","-i",a,"-af",f"{corte},{corte}",b], check=True)
+            audios.append(b); duracoes.append(dur(b) + 0.35)
     video = os.path.join(tmp, "v.mp4")
     ff = subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-",
                            "-c:v","libx264","-pix_fmt","yuv420p","-preset","veryfast","-crf","20",video], stdin=subprocess.PIPE)
