@@ -6,7 +6,7 @@
    "tela": "O NOME\nVERDADEIRO\nDO ESTÁDIO",
    "fala": "Você sabe o nome verdadeiro dos estádios?",
    "icone": "pergunta",
-   "cor": 0
+   "cor": 4
   },
   {
    "numero": 1,
@@ -45,7 +45,7 @@
    "tela": "ACERTOU\nOS TRÊS?",
    "fala": "Acertou os três? Comenta aqui, com o estádio do seu time.",
    "icone": "estrela",
-   "cor": 4
+   "cor": 0
   }
  ]
 }

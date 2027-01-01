@@ -5,32 +5,38 @@
   {
    "tela": "EDÍLSON\nPRECISARIA DE\nTRÊS VIDAS",
    "fala": "Um dirigente do Real Madrid disse que Edílson precisaria de três vidas para ser um Karembeu.",
-   "icone": "coracoes"
+   "icone": "coracoes",
+   "cor": 1
   },
   {
    "tela": "7 DE JANEIRO\nDE 2000",
    "fala": "Aí veio o Mundial de dois mil, no Morumbi: Corinthians contra Real.",
-   "icone": "bola"
+   "icone": "bola",
+   "cor": 2
   },
   {
    "tela": "EDÍLSON\nEMPATA",
    "fala": "O Real saiu na frente, e Edílson empatou.",
-   "icone": "camisa-preta"
+   "icone": "camisa-preta",
+   "cor": 3
   },
   {
    "tela": "POR ENTRE\nAS PERNAS",
    "fala": "Depois, passou a bola entre as pernas de Karembeu e virou o jogo.",
-   "icone": "chuteira"
+   "icone": "chuteira",
+   "cor": 4
   },
   {
    "tela": "FIM DE JOGO:\n2 x 2",
    "fala": "O Real ainda empatou, mas a caneta ficou para a história.",
-   "icone": "estrela"
+   "icone": "estrela",
+   "cor": 0
   },
   {
    "tela": "A MELHOR\nCANETA?",
    "fala": "Qual foi a melhor caneta que você já viu?",
-   "icone": "pergunta"
+   "icone": "pergunta",
+   "cor": 1
   }
  ]
 }
