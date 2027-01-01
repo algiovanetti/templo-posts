@@ -1,0 +1,36 @@
+{
+ "id": "2027-01-12",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "A TAÇA DO TRI\nFOI ROUBADA",
+   "fala": "A taça do tri foi roubada no Rio, e nunca mais apareceu.",
+   "icone": "taca"
+  },
+  {
+   "tela": "VIDRO À PROVA\nDE BALAS",
+   "fala": "Em mil novecentos e oitenta e três, ela ficava atrás de um vidro à prova de balas.",
+   "icone": "cadeado"
+  },
+  {
+   "tela": "SÓ QUE PRESO\nCOM PREGOS",
+   "fala": "Só que o vidro era preso na parede com pregos.",
+   "icone": "martelo"
+  },
+  {
+   "tela": "DERRETIDA OU\nVENDIDA?",
+   "fala": "Uns dizem que ela foi derretida. Outros, que foi vendida.",
+   "icone": "fogo"
+  },
+  {
+   "tela": "E NÃO FOI A\nPRIMEIRA VEZ",
+   "fala": "Em sessenta e seis, roubaram a taça em Londres. Quem achou foi um cachorro.",
+   "icone": "pata"
+  },
+  {
+   "tela": "ONDE ELA\nFOI PARAR?",
+   "fala": "Onde você acha que ela foi parar?",
+   "icone": "pergunta"
+  }
+ ]
+}

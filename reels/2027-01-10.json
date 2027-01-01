@@ -1,0 +1,51 @@
+{
+ "id": "2027-01-10",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "O NOME\nVERDADEIRO\nDO ESTÁDIO",
+   "fala": "Você sabe o nome verdadeiro dos estádios?",
+   "icone": "pergunta",
+   "cor": 0
+  },
+  {
+   "numero": 1,
+   "tela": "Qual é o Estádio Jornalista Mário Filho?",
+   "fala": "Qual é o Estádio Jornalista Mário Filho?",
+   "opcoes": [
+    "São Januário",
+    "Maracanã",
+    "Pacaembu"
+   ],
+   "certa": 1
+  },
+  {
+   "numero": 2,
+   "tela": "E o Estádio Cícero Pompeu de Toledo?",
+   "fala": "E o Estádio Cícero Pompeu de Toledo?",
+   "opcoes": [
+    "Morumbi",
+    "Vila Belmiro",
+    "Canindé"
+   ],
+   "certa": 0
+  },
+  {
+   "numero": 3,
+   "tela": "E o Estádio Governador Magalhães Pinto?",
+   "fala": "E o Governador Magalhães Pinto?",
+   "opcoes": [
+    "Independência",
+    "Serra Dourada",
+    "Mineirão"
+   ],
+   "certa": 2
+  },
+  {
+   "tela": "ACERTOU\nOS TRÊS?",
+   "fala": "Acertou os três? Comenta aqui, com o estádio do seu time.",
+   "icone": "estrela",
+   "cor": 4
+  }
+ ]
+}

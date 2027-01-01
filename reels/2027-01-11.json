@@ -1,0 +1,36 @@
+{
+ "id": "2027-01-11",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "ELE VIROU\nNOME DE LEI",
+   "fala": "Este campeão do mundo virou nome de lei.",
+   "icone": "balanca"
+  },
+  {
+   "tela": "GÉRSON,\nO CANHOTINHA\nDE OURO",
+   "fala": "Gérson nasceu em onze de janeiro e fez gol na final da Copa de setenta.",
+   "icone": "chuteira-ouro"
+  },
+  {
+   "tela": "O COMERCIAL\nDE 1976",
+   "fala": "Em setenta e seis, num comercial de cigarro, disse que gostava de levar vantagem em tudo.",
+   "icone": "tv"
+  },
+  {
+   "tela": "A LEI\nDE GÉRSON",
+   "fala": "A frase pegou, e virou sinônimo de esperteza: a Lei de Gérson.",
+   "icone": "balanca"
+  },
+  {
+   "tela": "ELE SE\nARREPENDEU",
+   "fala": "Depois, ele disse que se arrependeu do comercial.",
+   "icone": "camisa-amarela"
+  },
+  {
+   "tela": "JÁ OUVIU\nESSA?",
+   "fala": "Você já ouviu essa expressão?",
+   "icone": "pergunta"
+  }
+ ]
+}

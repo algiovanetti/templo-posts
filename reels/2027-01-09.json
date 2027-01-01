@@ -1,0 +1,36 @@
+{
+ "id": "2027-01-09",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "A CAMISA AZUL\nNASCEU DE\nUMA REZA",
+   "fala": "Contam que a camisa azul do Brasil nasceu de uma reza.",
+   "icone": "camisa-azul"
+  },
+  {
+   "tela": "TODO MUNDO\nDE AMARELO",
+   "fala": "Na final de cinquenta e oito, Brasil e Suécia jogavam de amarelo, e o Brasil perdeu o sorteio.",
+   "icone": "camisa-amarela"
+  },
+  {
+   "tela": "DE BRANCO,\nNÃO!",
+   "fala": "De branco, ninguém queria: lembrava a derrota de cinquenta.",
+   "icone": "camisa-branca"
+  },
+  {
+   "tela": "O AZUL\nDO MANTO",
+   "fala": "O chefe da delegação viu Nossa Senhora Aparecida e escolheu o azul do manto.",
+   "icone": "estrela"
+  },
+  {
+   "tela": "BRASIL 5 x 2",
+   "fala": "Os escudos foram costurados às pressas. Cinco a dois, campeão do mundo.",
+   "icone": "taca"
+  },
+  {
+   "tela": "AZUL OU\nAMARELA?",
+   "fala": "Qual você prefere: a azul ou a amarela?",
+   "icone": "pergunta"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "2027-01-08",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "ARTILHEIROS\nDO BRASIL",
+   "fala": "Artilheiros do Brasil em Copas. Três perguntas.",
+   "icone": "chuteira-ouro",
+   "cor": 0
+  },
+  {
+   "numero": 1,
+   "tela": "Quem fez mais gols pelo Brasil em Copas?",
+   "fala": "Quem fez mais gols pelo Brasil em Copas?",
+   "opcoes": [
+    "Ronaldo",
+    "Pelé",
+    "Neymar"
+   ],
+   "certa": 0
+  },
+  {
+   "numero": 2,
+   "tela": "Quem fez gol em todos os jogos da Copa de 1970?",
+   "fala": "Quem fez gol em todos os jogos da Copa de setenta?",
+   "opcoes": [
+    "Tostão",
+    "Rivellino",
+    "Jairzinho"
+   ],
+   "certa": 2
+  },
+  {
+   "numero": 3,
+   "tela": "Quem foi o artilheiro da Copa de 1950?",
+   "fala": "E quem foi o artilheiro da Copa de cinquenta?",
+   "opcoes": [
+    "Zizinho",
+    "Ademir",
+    "Friaça"
+   ],
+   "certa": 1
+  },
+  {
+   "tela": "QUANTAS VOCÊ\nACERTOU?",
+   "fala": "Quantas você acertou? Comenta aqui.",
+   "icone": "estrela",
+   "cor": 4
+  }
+ ]
+}

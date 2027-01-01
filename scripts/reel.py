@@ -87,6 +87,55 @@ def cena_quiz(base, c, estado, frac_timer=None, k=999):
         fs = ANTON(120); d.text(((W-d.textlength(seg, font=fs))/2, y+70), seg, font=fs, fill=GOLD)
     return im
 
+# --- cenas com ícone: fundo colorido em movimento, desenho animado e texto entrando linha a linha ---
+ICONES = os.path.join(os.path.dirname(__file__), "..", "icones")
+PALETAS = [((233,191,90),(221,175,70)), ((24,122,72),(20,106,62)), ((22,92,140),(18,78,122)), ((176,70,44),(156,60,38)), ((104,40,84),(90,34,74))]
+PASSO = 320
+def listras(n):
+    """Faixas diagonais, largas o bastante para deslizar um período inteiro sem emenda."""
+    a, b = PALETAS[n % len(PALETAS)]; lw = W + PASSO
+    im = Image.new("RGB", (lw, H), a); d = ImageDraw.Draw(im)
+    for x in range(-H - PASSO, lw + PASSO, PASSO):
+        d.polygon([(x, H), (x+PASSO//2, H), (x+PASSO//2+H, 0), (x+H, 0)], fill=b)
+    return im
+
+def salto(t):
+    """Entrada com leve passagem do ponto (0 a 1)."""
+    t = min(1.0, max(0.0, t)) - 1; return 1 + 2.7*t**3 + 1.7*t**2
+
+def render_viva(ff, c, dfala, ordem, marca, anterior):
+    import math
+    escuro = ordem % len(PALETAS) == 0; cor = DARK if escuro else CREAM
+    bg = listras(ordem); ic = Image.open(os.path.join(ICONES, c["icone"] + ".png")).convert("RGBA").resize((540, 540), Image.LANCZOS)
+    if escuro:  # desenhos dourados somem no fundo dourado: disco claro atrás
+        disco = Image.new("RGBA", (680, 680), (0,0,0,0)); ImageDraw.Draw(disco).ellipse((4, 4, 676, 676), fill=CREAM)
+        pq = ic.resize((470, 470), Image.LANCZOS); disco.alpha_composite(pq, (105, 105)); ic = disco
+    med = ImageDraw.Draw(bg); linhas = c["tela"].split("\n"); size = 190; f = ANTON(size)
+    while max(med.textlength(l, font=f) for l in linhas) > W-170 or len(linhas)*size*1.12 > 500: size -= 6; f = ANTON(size)
+    alt = int(size*1.12); y0 = 820 + (500 - alt*len(linhas))//2; camadas = []
+    for l in linhas:
+        cam = Image.new("RGBA", (W, alt+50), (0,0,0,0)); ImageDraw.Draw(cam).text(((W-med.textlength(l, font=f))/2, 0), l, font=f, fill=cor); camadas.append(cam)
+    n = int(dfala*FPS); partes = pedacos(c["fala"]); tot = sum(map(len, partes)); acc = 0; lim = []
+    for p in partes: acc += len(p); lim.append(acc/tot)
+    giro = {}; t = "@TEMPLODASMEMORIAS"; mx = (W-med.textlength(t, font=marca))/2; fr = anterior
+    for k in range(n):
+        dx = (k*3) % PASSO; fr = bg.crop((PASSO-dx, 0, PASSO-dx+W, H)); d = ImageDraw.Draw(fr)
+        fase = (k//2) % 45; ang = round(5*math.sin(2*math.pi*fase/45), 2); e = salto((k+3)/14)
+        if k < 11:
+            lado = max(8, int(ic.width*e)); im = ic.resize((lado, lado), Image.BILINEAR)
+        else:
+            if fase not in giro: giro[fase] = ic.rotate(ang, Image.BICUBIC)
+            im = giro[fase]
+        fr.paste(im, ((W-im.width)//2, 500-im.height//2 + int(14*math.sin(2*math.pi*k/70))), im)
+        for j, cam in enumerate(camadas):
+            e = min(1.0, max(0.0, (k+4-j*4)/9))
+            if e > 0: fr.paste(cam, (0, y0 + j*alt + int((1-e)**2*260)), cam)
+        legenda(fr, partes[next(i for i, v in enumerate(lim) if k/max(1, n-1) <= v+1e-9)])
+        d.text((mx, H-200), t, font=marca, fill=cor)
+        if anterior is not None and k < 6: fr = Image.blend(anterior, fr, (k+1)/6)
+        ff.stdin.write(fr.tobytes())
+    return fr
+
 def legenda(img, texto):
     d = ImageDraw.Draw(img); f = OSW(64)
     palavras = texto.split(); linhas = []; l = ""
@@ -159,6 +208,8 @@ def main():
     for i, c in enumerate(r["cenas"]):
         if "opcoes" in c:
             anterior = render_quiz(ff, base, c, duracoes[i], marca, anterior); continue
+        if "icone" in c:
+            anterior = render_viva(ff, c, duracoes[i], c.get("cor", i), marca, anterior); continue
         img = cena(base, c["tela"]); d = ImageDraw.Draw(img)
         t = "@TEMPLODASMEMORIAS"; d.text(((W-d.textlength(t, font=marca))/2, H-200), t, font=marca, fill=GOLD)
         n = int(duracoes[i]*FPS); parts = pedacos(c["fala"]); tot = sum(len(p) for p in parts); lim = []; acc = 0

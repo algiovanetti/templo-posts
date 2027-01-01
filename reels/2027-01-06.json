@@ -1,0 +1,51 @@
+{
+ "id": "2027-01-06",
+ "voz": "pt-BR-AntonioNeural",
+ "cenas": [
+  {
+   "tela": "ONDE ELES\nCOMEÇARAM?",
+   "fala": "Onde eles começaram? Três craques do penta.",
+   "icone": "camisa-amarela",
+   "cor": 0
+  },
+  {
+   "numero": 1,
+   "tela": "Em que clube Ronaldo estreou como profissional?",
+   "fala": "Em que clube Ronaldo estreou como profissional?",
+   "opcoes": [
+    "Flamengo",
+    "Cruzeiro",
+    "Botafogo"
+   ],
+   "certa": 1
+  },
+  {
+   "numero": 2,
+   "tela": "E Ronaldinho Gaúcho?",
+   "fala": "E Ronaldinho Gaúcho?",
+   "opcoes": [
+    "Grêmio",
+    "Internacional",
+    "Juventude"
+   ],
+   "certa": 0
+  },
+  {
+   "numero": 3,
+   "tela": "E Rivaldo?",
+   "fala": "E Rivaldo?",
+   "opcoes": [
+    "Sport",
+    "Náutico",
+    "Santa Cruz"
+   ],
+   "certa": 2
+  },
+  {
+   "tela": "ACERTOU\nOS TRÊS?",
+   "fala": "Acertou os três? Comenta aqui e marca um amigo.",
+   "icone": "estrela",
+   "cor": 4
+  }
+ ]
+}
